@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Fundamentals - LearnHub</title>
+    <link rel="icon" href="./images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/elan.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="./images/logo.png" alt="LearnHub Logo">
+            <h1>LearnHub</h1>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li class="dropdown">
+                <a href="#">Help and Support <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="#" id="faq-link">FAQ</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+            </li>
+            <li><a href="elen.html">E-learning</a></li>
+            <li><a href="elab.html">E-Library</a></li>
+            <li><a href="roadway.html">Road Way Map</a></li>
+        </ul>
+        
+        <div class="nav-right">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search courses...">
+            </div>
+            <button class="btn btn-login" id="login-btn">Login</button>
+            <button class="btn btn-signup" id="signup-btn">Sign Up</button>
+            <div class="profile">
+                <div class="profile-circle">G</div>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About Us</a>
+        <a href="#" id="mobile-faq-link">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="elen.html">E-learning</a>
+        <a href="elab.html">E-Library</a>
+        <a href="roadway.html">Road Way Map</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Course Header -->
+        <div class="course-header">
+            <h1>HTML Fundamentals</h1>
+            <div class="course-meta">
+                <div class="meta-item">
+                    <i class="fas fa-clock"></i>
+                    <span>10 hours</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fas fa-film"></i>
+                    <span>10 videos</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fas fa-signal"></i>
+                    <span>Beginner</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fas fa-star"></i>
+                    <span>4.2 (1,200 ratings)</span>
+                </div>
+            </div>
+            <p class="course-description">
+                Learn the fundamentals of HTML, the standard markup language for creating web pages. This course covers everything from basic tags to semantic HTML5 elements, forms, tables, and more. By the end of this course, you'll be able to create structured, accessible web pages.
+            </p>
+        </div>
+
+        <!-- Progress Section -->
+        <div class="progress-section">
+            <div class="progress-header">
+                <h3>Course Progress</h3>
+                <span id="progress-percentage">0%</span>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <p class="progress-text">Complete all videos to finish the course</p>
+        </div>
+
+        <!-- Video Section -->
+        <div class="video-section">
+            <div class="video-player">
+                <div class="video-container">
+                    <iframe id="video-frame" src="https://www.youtube.com/embed/qz0aGYrrlhU" allowfullscreen></iframe>
+                </div>
+                <div class="video-info">
+                    <h2 class="video-title" id="video-title">Introduction to HTML</h2>
+                    <p class="video-description" id="video-description">
+                        In this introductory video, we'll explore what HTML is, why it's important, and how it forms the foundation of every website. We'll also set up our development environment and create our first HTML page.
+                    </p>
+                    <div class="video-nav">
+                        <button class="nav-btn" id="prev-btn" disabled>
+                            <i class="fas fa-arrow-left"></i> Previous
+                        </button>
+                        <button class="nav-btn" id="next-btn">
+                            Next <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="playlist">
+                <div class="playlist-header">
+                    Course Content
+                </div>
+                <div class="playlist-item active" data-video="qz0aGYrrlhU" data-index="0">
+                    <div class="video-number">1</div>
+                    <div class="video-info-small">
+                        <div class="video-title-small">Introduction to HTML</div>
+                        <div class="video-duration">12:34</div>
+                    </div>
+                    <i class="fas fa-check-circle video-check"></i>
+                </div>
+                <div class="playlist-item" data-video="UB1O30fR-EE" data-index="1">
+                    <div class="video-number">2</div>
+                    <div class="video-info-small">
+                        <div class="video-title-small">HTML Document Structure</div>
+                        <div class="video-duration">15:20</div>
+                    </div>
+                    <i class="fas fa-check-circle video-check"></i>
+                </div>
+                <div class="playlist-item" data-video="kMT54MPz9oE" data-index="2">
+                    <div class="video-number">3</div>
+                    <div class="video-info-small">
+                        <div class="video-title-small">HTML Headings and Paragraphs</div>
+                        <div class="video-duration">10:45</div>
+                    </div>
+                    <i class="fas fa-check-circle video-check"></i>
+                </div>
+                <div class="playlist-item" data-video="hrZqiCUx6pl" data-index="3">
+                    <div class="video-number">4</div>
+                    <div class="video-info-small">
+                        <div class="video-title-small">HTML Links and Images</div>
+                        <div class="video-duration">18:12</div>
+                    </div>
+                    <i class="fas fa-check-circle video-check"></i>
+                </div>
+                <div class="playlist-item" data-video="2QRZ6B5f2bI" data-index="4">
+                    <div class="video-number">5</div>
+                    <div class="video-info-small">
+                        <div class="video-title-small">HTML Lists</div>
+                        <div class="video-duration">09:30</div>
+                    </div>
+                    <i class="fas fa-check-circle video-check"></i>
+                </div>
+                <div class="playlist-item" data-video="Kq2izg_M9AE" data-index="5">
+                    <div class="video-number">6</div>
+                    <div class="video-info-small">
+                        <div class="video-title-small">HTML Tables</div>
+                        <div class="video-duration">14:25</div>
+                    </div>
+                    <i class="fas fa-check-circle video-check"></i>
+                </div>
+                <div class="playlist-item" data-video="fNcJuPLIzgo" data-index="6">
+                    <div class="video-number">7</div>
+                    <div class="video-info-small">
+                        <div class="video-title-small">HTML Forms</div>
+                        <div class="video-duration">22:10</div>
+                    </div>
+                    <i class="fas fa-check-circle video-check"></i>
+                </div>
+                <div class="playlist-item" data-video="Z9u8G5cM1y8" data-index="7">
+                    <div class="video-number">8</div>
+                    <div class="video-info-small">
+                        <div class="video-title-small">HTML5 Semantic Elements</div>
+                        <div class="video-duration">16:40</div>
+                    </div>
+                    <i class="fas fa-check-circle video-check"></i>
+                </div>
+                <div class="playlist-item" data-video="qDPoFZ5CS2U" data-index="8">
+                    <div class="video-number">9</div>
+                    <div class="video-info-small">
+                        <div class="video-title-small">HTML Multimedia</div>
+                        <div class="video-duration">13:55</div>
+                    </div>
+                    <i class="fas fa-check-circle video-check"></i>
+                </div>
+                <div class="playlist-item" data-video="qz0aGYrrlhU" data-index="9">
+                    <div class="video-number">10</div>
+                    <div class="video-info-small">
+                        <div class="video-title-small">Putting It All Together</div>
+                        <div class="video-duration">19:05</div>
+                    </div>
+                    <i class="fas fa-check-circle video-check"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Courses -->
+        <div class="related-courses">
+            <h2 class="section-title">Related Courses</h2>
+            <div class="course-grid">
+                <!-- Course 1 -->
+                <div class="course-card">
+                    <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');"></div>
+                    <div class="course-content">
+                        <h3 class="course-title">CSS Styling Fundamentals</h3>
+                        <div class="course-info">
+                            <span>Beginner</span>
+                            <span class="course-rating">★★★★☆ (4.5)</span>
+                        </div>
+                        <a href="#" class="course-link">View Course</a>
+                    </div>
+                </div>
+                
+                <!-- Course 2 -->
+                <div class="course-card">
+                    <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80');"></div>
+                    <div class="course-content">
+                        <h3 class="course-title">JavaScript for Beginners</h3>
+                        <div class="course-info">
+                            <span>Beginner</span>
+                            <span class="course-rating">★★★★★ (4.8)</span>
+                        </div>
+                        <a href="#" class="course-link">View Course</a>
+                    </div>
+                </div>
+                
+                <!-- Course 3 -->
+                <div class="course-card">
+                    <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');"></div>
+                    <div class="course-content">
+                        <h3 class="course-title">Responsive Web Design</h3>
+                        <div class="course-info">
+                            <span>Intermediate</span>
+                            <span class="course-rating">★★★★☆ (4.6)</span>
+                        </div>
+                        <a href="#" class="course-link">View Course</a>
+                    </div>
+                </div>
+                
+                <!-- Course 4 -->
+                <div class="course-card">
+                    <div class="course-img" style="background-image: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');"></div>
+                    <div class="course-content">
+                        <h3 class="course-title">Frontend Development</h3>
+                        <div class="course-info">
+                            <span>Intermediate</span>
+                            <span class="course-rating">★★★★☆ (4.4)</span>
+                        </div>
+                        <a href="#" class="course-link">View Course</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>LearnHub</h3>
+                <p>Your gateway to knowledge and skill development. Join thousands of learners today!</p>
+                <div class="app-download">
+                    <a href="#" class="app-btn">
+                        <i class="fab fa-apple"></i>
+                        <div>
+                            <small>Download on the</small>
+                            <div>App Store</div>
+                        </div>
+                    </a>
+                    <a href="#" class="app-btn">
+                        <i class="fab fa-google-play"></i>
+                        <div>
+                            <small>Get it on</small>
+                            <div>Google Play</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="elen.html">E-learning</a></li>
+                    <li><a href="elab.html">E-Library</a></li>
+                    <li><a href="roadway.html">Road Way Map</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul class="footer-links">
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#" id="footer-faq-link">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <div class="social-buttons">
+                    <a href="#" class="social-btn">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-btn">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-btn">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-btn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2023 LearnHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+   <script src="/Htet_Bhone_Hlliang(2838670)/Js/elen.js"></script>
+</body>
+</html>

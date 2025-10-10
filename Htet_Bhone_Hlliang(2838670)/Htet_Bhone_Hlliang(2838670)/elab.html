@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Library - LearnHub</title>
+    <link rel="icon" href="./images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/elab.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="./images/logo.png" alt="LearnHub Logo">
+            <h1>LearnHub</h1>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li class="dropdown">
+                <a href="#">Help and Support <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="#" id="faq-link">FAQ</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+            </li>
+            <li><a href="elen.html">E-learning</a></li>
+            <li><a href="elab.html">E-Library</a></li>
+            <li><a href="roadway.html">Road Way Map</a></li>
+        </ul>
+        
+        <div class="nav-right">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search courses...">
+            </div>
+            <button class="btn btn-login" id="login-btn">Login</button>
+            <button class="btn btn-signup" id="signup-btn">Sign Up</button>
+            <div class="profile">
+                <div class="profile-circle">G</div>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About Us</a>
+        <a href="#" id="mobile-faq-link">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="elen.html">E-learning</a>
+        <a href="elab.html">E-Library</a>
+        <a href="roadway.html">Road Way Map</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Page Header -->
+        <div class="page-header">
+            <h1>E-Library</h1>
+            <p>Explore our extensive collection of educational books and resources. Read online or download PDFs for offline study.</p>
+        </div>
+
+        <!-- Library Filters -->
+        <div class="library-filters">
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="all">All Books</button>
+                <button class="filter-btn" data-category="programming">Programming</button>
+                <button class="filter-btn" data-category="design">Design</button>
+                <button class="filter-btn" data-category="business">Business</button>
+                <button class="filter-btn" data-category="science">Science</button>
+                <button class="filter-btn" data-category="math">Mathematics</button>
+            </div>
+            <div class="search-filter">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search books...">
+            </div>
+        </div>
+
+        <!-- Programming Books -->
+        <div class="categories-section">
+            <h2 class="section-title">Programming & Development</h2>
+            <div class="books-grid">
+                <!-- Book 1 -->
+                <div class="book-card" data-category="programming">
+                    <div class="book-image" style="background-image: url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80');">
+                        <div class="book-badge">Bestseller</div>
+                    </div>
+                    <div class="book-content">
+                        <h3 class="book-title">Clean Code: A Handbook of Agile Software Craftsmanship</h3>
+                        <p class="book-author">by Robert C. Martin</p>
+                        <div class="book-review">
+                            <div class="book-rating">★★★★★</div>
+                            <div class="review-count">(4.8/5 • 1,240 reviews)</div>
+                        </div>
+                        <p class="book-description">Even bad code can function. But if code isn't clean, it can bring a development organization to its knees. This book is a must for any developer, software engineer, project manager, team lead, or systems analyst with an interest in producing better code.</p>
+                        <div class="book-actions">
+                            <button class="action-btn read-btn" data-book="clean-code">
+                                <i class="fas fa-book-open"></i> Read Online
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Download PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Book 2 -->
+                <div class="book-card" data-category="programming">
+                    <div class="book-image" style="background-image: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80');">
+                        <div class="book-badge">New</div>
+                    </div>
+                    <div class="book-content">
+                        <h3 class="book-title">JavaScript: The Definitive Guide</h3>
+                        <p class="book-author">by David Flanagan</p>
+                        <div class="book-review">
+                            <div class="book-rating">★★★★☆</div>
+                            <div class="review-count">(4.6/5 • 890 reviews)</div>
+                        </div>
+                        <p class="book-description">This book is for programmers who want to learn JavaScript and for web developers who want to take their understanding and mastery to the next level. It provides a comprehensive description of the core JavaScript language and both the legacy and standard DOM APIs implemented by web browsers.</p>
+                        <div class="book-actions">
+                            <button class="action-btn read-btn" data-book="javascript-guide">
+                                <i class="fas fa-book-open"></i> Read Online
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Download PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Book 3 -->
+                <div class="book-card" data-category="programming">
+                    <div class="book-image" style="background-image: url('https://images.unsplash.com/photo-1517697471339-4aa32003c11a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1476&q=80');">
+                        <div class="book-badge">Popular</div>
+                    </div>
+                    <div class="book-content">
+                        <h3 class="book-title">The Pragmatic Programmer</h3>
+                        <p class="book-author">by Andrew Hunt, David Thomas</p>
+                        <div class="book-review">
+                            <div class="book-rating">★★★★★</div>
+                            <div class="review-count">(4.9/5 • 2,150 reviews)</div>
+                        </div>
+                        <p class="book-description">Straight from the programming trenches, The Pragmatic Programmer cuts through the increasing specialization and technicalities of modern software development to examine the core process--what do you do, as an individual programmer, to be more productive and to produce more.</p>
+                        <div class="book-actions">
+                            <button class="action-btn read-btn" data-book="pragmatic-programmer">
+                                <i class="fas fa-book-open"></i> Read Online
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Download PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Book 4 -->
+                <div class="book-card" data-category="programming">
+                    <div class="book-image" style="background-image: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80');">
+                        <div class="book-badge">Free</div>
+                    </div>
+                    <div class="book-content">
+                        <h3 class="book-title">Python Crash Course</h3>
+                        <p class="book-author">by Eric Matthes</p>
+                        <div class="book-review">
+                            <div class="book-rating">★★★★☆</div>
+                            <div class="review-count">(4.7/5 • 1,560 reviews)</div>
+                        </div>
+                        <p class="book-description">A fast-paced, no-nonsense guide to programming in Python. This book teaches beginners the basics of programming in Python with a focus on real projects. It's the perfect resource for anyone who wants to learn how to program with Python and get things done.</p>
+                        <div class="book-actions">
+                            <button class="action-btn read-btn" data-book="python-crash">
+                                <i class="fas fa-book-open"></i> Read Online
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Download PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Design Books -->
+        <div class="categories-section">
+            <h2 class="section-title">Design & Creativity</h2>
+            <div class="books-grid">
+                <!-- Book 1 -->
+                <div class="book-card" data-category="design">
+                    <div class="book-image" style="background-image: url('https://images.unsplash.com/photo-1541963463532-d68292c34b19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1376&q=80');">
+                        <div class="book-badge">Popular</div>
+                    </div>
+                    <div class="book-content">
+                        <h3 class="book-title">Don't Make Me Think</h3>
+                        <p class="book-author">by Steve Krug</p>
+                        <div class="book-review">
+                            <div class="book-rating">★★★★★</div>
+                            <div class="review-count">(4.8/5 • 980 reviews)</div>
+                        </div>
+                        <p class="book-description">A common sense approach to web usability. This book is one of the most loved and recommended books on web usability. It's a short, profusely illustrated guide to the principles of intuitive navigation and information design.</p>
+                        <div class="book-actions">
+                            <button class="action-btn read-btn" data-book="dont-make-me-think">
+                                <i class="fas fa-book-open"></i> Read Online
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Download PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Book 2 -->
+                <div class="book-card" data-category="design">
+                    <div class="book-image" style="background-image: url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80');">
+                        <div class="book-badge">Bestseller</div>
+                    </div>
+                    <div class="book-content">
+                        <h3 class="book-title">The Design of Everyday Things</h3>
+                        <p class="book-author">by Don Norman</p>
+                        <div class="book-review">
+                            <div class="book-rating">★★★★☆</div>
+                            <div class="review-count">(4.5/5 • 1,120 reviews)</div>
+                        </div>
+                        <p class="book-description">A powerful book about how design serves as the communication between object and user, and how to optimize that conduit of communication in order to make the experience of using the object pleasurable.</p>
+                        <div class="book-actions">
+                            <button class="action-btn read-btn" data-book="design-everyday">
+                                <i class="fas fa-book-open"></i> Read Online
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Download PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Book 3 -->
+                <div class="book-card" data-category="design">
+                    <div class="book-image" style="background-image: url('https://images.unsplash.com/photo-1517697471339-4aa32003c11a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1476&q=80');">
+                        <div class="book-badge">New</div>
+                    </div>
+                    <div class="book-content">
+                        <h3 class="book-title">Steal Like an Artist</h3>
+                        <p class="book-author">by Austin Kleon</p>
+                        <div class="book-review">
+                            <div class="book-rating">★★★★☆</div>
+                            <div class="review-count">(4.4/5 • 760 reviews)</div>
+                        </div>
+                        <p class="book-description">You don't need to be a genius, you just need to be yourself. That's the message from Austin Kleon, a young writer and artist who knows that creativity is everywhere, creativity is for everyone.</p>
+                        <div class="book-actions">
+                            <button class="action-btn read-btn" data-book="steal-like-artist">
+                                <i class="fas fa-book-open"></i> Read Online
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Download PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Book 4 -->
+                <div class="book-card" data-category="design">
+                    <div class="book-image" style="background-image: url('https://images.unsplash.com/photo-1541963463532-d68292c34b19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1376&q=80');">
+                        <div class="book-badge">Free</div>
+                    </div>
+                    <div class="book-content">
+                        <h3 class="book-title">HTML and CSS: Design and Build Websites</h3>
+                        <p class="book-author">by Jon Duckett</p>
+                        <div class="book-review">
+                            <div class="book-rating">★★★★★</div>
+                            <div class="review-count">(4.9/5 • 1,430 reviews)</div>
+                        </div>
+                        <p class="book-description">A full-color introduction to the basics of HTML and CSS from the publishers of Wrox! This educational book is one that you will enjoy picking up, reading, then referring back to. It will make you wish other technical topics were presented in such a simple, attractive and engaging way!</p>
+                        <div class="book-actions">
+                            <button class="action-btn read-btn" data-book="html-css">
+                                <i class="fas fa-book-open"></i> Read Online
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Download PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Business Books -->
+        <div class="categories-section">
+            <h2 class="section-title">Business & Entrepreneurship</h2>
+            <div class="books-grid">
+                <!-- Book 1 -->
+                <div class="book-card" data-category="business">
+                    <div class="book-image" style="background-image: url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80');">
+                        <div class="book-badge">Bestseller</div>
+                    </div>
+                    <div class="book-content">
+                        <h3 class="book-title">The Lean Startup</h3>
+                        <p class="book-author">by Eric Ries</p>
+                        <div class="book-review">
+                            <div class="book-rating">★★★★☆</div>
+                            <div class="review-count">(4.6/5 • 1,890 reviews)</div>
+                        </div>
+                        <p class="book-description">Most startups fail. But many of those failures are preventable. The Lean Startup is a new approach being adopted across the globe, changing the way companies are built and new products are launched.</p>
+                        <div class="book-actions">
+                            <button class="action-btn read-btn" data-book="lean-startup">
+                                <i class="fas fa-book-open"></i> Read Online
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Download PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Book 2 -->
+                <div class="book-card" data-category="business">
+                    <div class="book-image" style="background-image: url('https://images.unsplash.com/photo-1517697471339-4aa32003c11a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1476&q=80');">
+                        <div class="book-badge">Popular</div>
+                    </div>
+                    <div class="book-content">
+                        <h3 class="book-title">Zero to One</h3>
+                        <p class="book-author">by Peter Thiel</p>
+                        <div class="book-review">
+                            <div class="book-rating">★★★★★</div>
+                            <div class="review-count">(4.7/5 • 1,540 reviews)</div>
+                        </div>
+                        <p class="book-description">What valuable company is nobody building? This book is about how to build companies that create new things. It draws on everything learned from Thiel's experiences as a co-founder of PayPal and Palantir to ask and answer the contrarian questions that lead to value creation.</p>
+                        <div class="book-actions">
+                            <button class="action-btn read-btn" data-book="zero-to-one">
+                                <i class="fas fa-book-open"></i> Read Online
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Download PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Book 3 -->
+                <div class="book-card" data-category="business">
+                    <div class="book-image" style="background-image: url('https://images.unsplash.com/photo-1541963463532-d68292c34b19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1376&q=80');">
+                        <div class="book-badge">New</div>
+                    </div>
+                    <div class="book-content">
+                        <h3 class="book-title">Good to Great</h3>
+                        <p class="book-author">by Jim Collins</p>
+                        <div class="book-review">
+                            <div class="book-rating">★★★★☆</div>
+                            <div class="review-count">(4.5/5 • 1,210 reviews)</div>
+                        </div>
+                        <p class="book-description">Can a good company become a great one? If so, how? After a five-year research project, Collins concludes that it is possible, but finds there are no silver bullets. Collins and his team of researchers began by sorting through a list of 1,435 companies, looking for those that made substantial improvements in their performance over time.</p>
+                        <div class="book-actions">
+                            <button class="action-btn read-btn" data-book="good-to-great">
+                                <i class="fas fa-book-open"></i> Read Online
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Download PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Book 4 -->
+                <div class="book-card" data-category="business">
+                    <div class="book-image" style="background-image: url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80');">
+                        <div class="book-badge">Free</div>
+                    </div>
+                    <div class="book-content">
+                        <h3 class="book-title">The 7 Habits of Highly Effective People</h3>
+                        <p class="book-author">by Stephen R. Covey</p>
+                        <div class="book-review">
+                            <div class="book-rating">★★★★★</div>
+                            <div class="review-count">(4.8/5 • 2,340 reviews)</div>
+                        </div>
+                        <p class="book-description">One of the most inspiring and impactful books ever written, The 7 Habits of Highly Effective People has captivated readers for 25 years. It has transformed the lives of presidents and CEOs, educators and parents—millions of people of all ages and occupations.</p>
+                        <div class="book-actions">
+                            <button class="action-btn read-btn" data-book="7-habits">
+                                <i class="fas fa-book-open"></i> Read Online
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Download PDF
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- E-Reader Modal -->
+    <div class="modal" id="reader-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modal-book-title">Clean Code: A Handbook of Agile Software Craftsmanship</h2>
+                <span class="close-modal" id="close-reader">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="book-content-text" id="book-content">
+                    <h2>Chapter 1: Clean Code</h2>
+                    <p>There are two parts to learning craftsmanship: knowledge and work. You must gain the knowledge of principles, patterns, practices, and heuristics that a craftsman knows, and you must also grind that knowledge into your fingers, eyes, and gut by working hard and practicing.</p>
+                    
+                    <p>We have all had to deal with code that is so bad that we were tempted to scrap it and start over. What is it that makes code bad? It might be that it's hard to understand, hard to modify, or full of duplication. It might be inconsistent, or it might use poor names for variables and functions.</p>
+                    
+                    <h2>Chapter 2: Meaningful Names</h2>
+                    <p>Names are everywhere in software. We name our variables, our functions, our arguments, classes, and packages. We name our source files and the directories that contain them. We name our jar files and war files and ear files. We name and name and name. Because we do so much of it, we'd better do it well.</p>
+                    
+                    <p>What follows are some simple rules for creating good names. Use Intention-Revealing Names. The name of a variable, function, or class should answer all the big questions. It should tell you why it exists, what it does, and how it is used. If a name requires a comment, then the name does not reveal its intent.</p>
+                    
+                    <h2>Chapter 3: Functions</h2>
+                    <p>Functions are the first line of organization in any program. You can think of them as paragraphs in a well-written article. In a well-written article, each paragraph has a single, clear purpose. In a well-written program, each function has a single, clear purpose.</p>
+                    
+                    <p>Functions should be small. How small? They should be hardly ever longer than 20 lines. The indent level of a function should not be greater than one or two. This, of course, makes the functions easier to read and understand.</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <div class="page-nav">
+                    <button class="page-btn" id="prev-page" disabled>
+                        <i class="fas fa-arrow-left"></i> Previous
+                    </button>
+                    <button class="page-btn" id="next-page">
+                        Next <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                <div class="page-info">
+                    Page <span id="current-page">1</span> of <span id="total-pages">3</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>LearnHub</h3>
+                <p>Your gateway to knowledge and skill development. Join thousands of learners today!</p>
+                <div class="app-download">
+                    <a href="#" class="app-btn">
+                        <i class="fab fa-apple"></i>
+                        <div>
+                            <small>Download on the</small>
+                            <div>App Store</div>
+                        </div>
+                    </a>
+                    <a href="#" class="app-btn">
+                        <i class="fab fa-google-play"></i>
+                        <div>
+                            <small>Get it on</small>
+                            <div>Google Play</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="elen.html">E-learning</a></li>
+                    <li><a href="elab.html">E-Library</a></li>
+                    <li><a href="roadway.html">Road Way Map</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul class="footer-links">
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#" id="footer-faq-link">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <div class="social-buttons">
+                    <a href="#" class="social-btn">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-btn">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-btn">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-btn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2023 LearnHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/Htet_Bhone_Hlliang(2838670)/Js/elab.js"></script>
+</body>
+</html>
